@@ -10,3 +10,4 @@ Here's how to release future updates to the client:
 6. Build the release for pypi. `python setup.py sdist`
 7. Release to pypi (you may have to install twine to do it `pip install twine`). `twine upload dist/*`
 8. The username and password for pypi are in the Shared Engineering folder in Lastpass
+9. Commit your changes and push to master.
